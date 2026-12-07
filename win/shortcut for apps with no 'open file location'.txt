@@ -1,0 +1,1 @@
+win+r -> shell:AppsFolder -> Terminal -> rclick -> Create shortcut -> "Can't create here... Do you want it on desktop?" -> Yes
