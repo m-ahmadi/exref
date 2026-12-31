@@ -19511,6 +19511,11 @@
                   "url": "https://sarmayex.com/panel"
                 },
                 {
+                  "name": "bitpin",
+                  "type": "url",
+                  "url": "https://bitpin.ir/"
+                },
+                {
                   "name": "coinex",
                   "type": "url",
                   "url": "https://www.coinex.com/en/"
